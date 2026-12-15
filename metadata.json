@@ -1,0 +1,6 @@
+{
+  "name": "供应链敏捷制造WebApp实验室",
+  "description": "围绕敏捷制造、准时制生产（JIT）与供应链协同的11大功能模块交互式实验平台，涵盖代数建模、六大行业案例、拉动响应、柔性排程、看板供料、仿真推演与AI智能诊断。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
